@@ -55,20 +55,19 @@
 ## Freelancing
 ![image](https://user-images.githubusercontent.com/5336690/71949044-064e9b80-320d-11ea-9dad-3bc1b8ff8749.png)
 
-## Marketplace=
+## Marketplace
   * https://www.sharetribe.com/
 
 ## Why Failed
   * http://startupgraveyard.io/
 
 ## Open Source
-  * [[http://www.catb.org/~esr/writings/magic-cauldron/magic-cauldron.html#toc3|Magic cauldron]]
+  * [http://www.catb.org/~esr/writings/magic-cauldron/magic-cauldron.html#toc3](Magic cauldron)
   * http://open-advice.org/Open-Advice.pdf
-
 
 ## Project Management
   * https://trello.com/
-
+  * https://www.pivotaltracker.com/
 
 ## List of Disruptive Tech
   * marketplace
