@@ -1,0 +1,98 @@
+## Startup definition
+  * a temporary organization designed to search for a repeatable and scalable business model - steve blank (entrepreneur, academic)
+  * a company that confused about - dave mcClure (500 startup founder)
+    * what its product is
+    * who its customer are
+    * how to make money
+    * once it figure out all 3 things, it cease being a startup and become a real business
+  * a company design to grow fast. being newly founded does not make a company a startup. nor is it necessary for startup to work on technology, or take venture funding, or have some sort of exit. the only essential thing is growth. - paul graham (y combinator founder)
+
+## online education
+  * https://www.youtube.com/watch?v=3nH1eidqc-Y
+## International Influencer
+  * paul graham
+  * Elob Musk
+  * Guy Kawasaki
+  * Tim O’Reilly
+  * Eric Ries
+  * the TechLead https://www.youtube.com/channel/UC4xKdmAXFh4ACyhpiQ_3qBw
+  * sexy cyborg https://www.youtube.com/channel/UCh_ugKacslKhsGGdXP0cRRA
+  * Jack Ma
+  * Lei Jun
+## Valuation
+  * [[https://www.startupprofessionals.com/linked/ten%20top%20techniques%20for%20startup%20valuation.pdf|recommended by yale]]
+## Testing/CI
+  * Fitnesse
+  * Cucumber
+  * Grekhin
+## cloud
+  * https://www.minio.io - selfhost s3 server compatible with aws s3 api
+  * https://www.staticaly.com - free cdn for anything
+## Crawler
+  * https://www.proxymesh.com/ - rotating proxy
+
+## Marketing / SEO
+  * https://www.privy.com/
+## Quick MVP tool
+  * https://bubble.is/
+  * https://www.wix.com
+  * https://airtable.com
+  * http://strapi.io/
+## Chatbot
+  * http://dialogflow.com
+  * https://pand.ai/ - use by AIA and alliance bank
+  * http://www.enovade.com/ - use by smart selangor
+  * http://m.me/ChatbotmyDemo & http://m.me/138007856909670 - done by carliff, use by mdec
+
+## Prediction & Recommendation Engine
+  * https://www.recombee.com/
+  * https://predictionio.apache.org/
+  * https://cloud.google.com/ml-engine/
+
+## Image manipulation
+  * https://www.remove.bg/
+
+## mail server
+  * https://mailtrap.io/
+
+## Translation
+  * https://unbabel.com/translators/
+
+## Freelancing
+{{:log:49395804_374990439712910_3180259790462910464_o.png?200|}}
+
+## Marketplace=
+  * https://www.sharetribe.com/
+
+## Why Failed
+  * http://startupgraveyard.io/
+
+## Open Source
+  * [[http://www.catb.org/~esr/writings/magic-cauldron/magic-cauldron.html#toc3|Magic cauldron]]
+  * http://open-advice.org/Open-Advice.pdf
+
+
+## Project Management
+  * https://trello.com/
+
+
+## List of Disruptive Tech
+  * marketplace
+  * big data
+  * machine learning
+  * vr
+  * autonomous
+  * ai
+  * crypto currency
+  * hyper connectivity
+  * sharing economy
+  * biometrics
+  * on demand
+  * iot
+  * smart api
+  * ar
+  * robotic
+  * blockchain
+  * mobile app
+  * cloud computing
+  * crowd funding
