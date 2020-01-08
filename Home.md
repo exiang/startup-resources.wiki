@@ -69,6 +69,14 @@
   * https://trello.com/
   * https://www.pivotaltracker.com/
 
+## Ecosystem builder tool
+  * https://www.metabeta.com/
+  * https://www.startupcommons.org 
+  * http://f6s.com/
+
+## SE impact measurement
+  * https://www.sopact.com/
+
 ## List of Disruptive Tech
   * marketplace
   * big data
