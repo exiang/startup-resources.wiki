@@ -62,7 +62,7 @@
   * http://startupgraveyard.io/
 
 ## Open Source
-  * [http://www.catb.org/~esr/writings/magic-cauldron/magic-cauldron.html#toc3](Magic cauldron)
+  * [Magic cauldron](http://www.catb.org/~esr/writings/magic-cauldron/magic-cauldron.html#toc3)
   * http://open-advice.org/Open-Advice.pdf
 
 ## Project Management
