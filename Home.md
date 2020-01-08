@@ -75,6 +75,8 @@
   * http://f6s.com/
   * https://tracxn.com/
   * https://ramenlife.co/
+  * https://kitesrm.com/
+  * https://www.skipsolabs.com/
 
 ## SE impact measurement
   * https://www.sopact.com/
