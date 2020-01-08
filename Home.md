@@ -53,7 +53,7 @@
   * https://unbabel.com/translators/
 
 ## Freelancing
-{{:log:49395804_374990439712910_3180259790462910464_o.png?200|}}
+![image](https://user-images.githubusercontent.com/5336690/71949044-064e9b80-320d-11ea-9dad-3bc1b8ff8749.png)
 
 ## Marketplace=
   * https://www.sharetribe.com/
