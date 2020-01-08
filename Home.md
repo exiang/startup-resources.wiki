@@ -1,11 +1,4 @@
-## Startup definition
-  * a temporary organization designed to search for a repeatable and scalable business model - steve blank (entrepreneur, academic)
-  * a company that confused about - dave mcClure (500 startup founder)
-    * what its product is
-    * who its customer are
-    * how to make money
-    * once it figure out all 3 things, it cease being a startup and become a real business
-  * a company design to grow fast. being newly founded does not make a company a startup. nor is it necessary for startup to work on technology, or take venture funding, or have some sort of exit. the only essential thing is growth. - paul graham (y combinator founder)
+
 
 ## online education
   * https://www.youtube.com/watch?v=3nH1eidqc-Y
@@ -96,3 +89,12 @@
   * mobile app
   * cloud computing
   * crowd funding
+
+## Startup definition
+  * a temporary organization designed to search for a repeatable and scalable business model - steve blank (entrepreneur, academic)
+  * a company that confused about - dave mcClure (500 startup founder)
+    * what its product is
+    * who its customer are
+    * how to make money
+    * once it figure out all 3 things, it cease being a startup and become a real business
+  * a company design to grow fast. being newly founded does not make a company a startup. nor is it necessary for startup to work on technology, or take venture funding, or have some sort of exit. the only essential thing is growth. - paul graham (y combinator founder)
