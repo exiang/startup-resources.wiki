@@ -13,7 +13,8 @@
   * Jack Ma
   * Lei Jun
 ## Startup Valuation
-  * [[https://www.startupprofessionals.com/linked/ten%20top%20techniques%20for%20startup%20valuation.pdf|recommended by yale]]
+  * [recommended by yale](https://www.startupprofessionals.com/linked/ten%20top%20techniques%20for%20startup%20valuation.pdf)
+
 ## Testing/CI
   * Fitnesse
   * Cucumber
