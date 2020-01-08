@@ -73,6 +73,8 @@
   * https://www.metabeta.com/
   * https://www.startupcommons.org 
   * http://f6s.com/
+  * https://tracxn.com/
+  * https://ramenlife.co/
 
 ## SE impact measurement
   * https://www.sopact.com/
