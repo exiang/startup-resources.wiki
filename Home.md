@@ -19,7 +19,7 @@
   * sexy cyborg https://www.youtube.com/channel/UCh_ugKacslKhsGGdXP0cRRA
   * Jack Ma
   * Lei Jun
-## Valuation
+## Startup Valuation
   * [[https://www.startupprofessionals.com/linked/ten%20top%20techniques%20for%20startup%20valuation.pdf|recommended by yale]]
 ## Testing/CI
   * Fitnesse
