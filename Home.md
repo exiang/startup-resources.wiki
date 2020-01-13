@@ -57,7 +57,13 @@
 
 ## Marketplace
   * https://www.sharetribe.com/
-
+## Data Backup solutions
+  * https://www.backblaze.com/
+## Recovery Plan
+  * [Carbonite](https://www.carbonite.com/)
+  * [Vembu BDR suite](https://www.vembu.com/vembu-bdr-suite/)
+  * Zetta backup & recovery
+  * Infrascale backup
 ## Why Failed
   * http://startupgraveyard.io/
 
