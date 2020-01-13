@@ -64,6 +64,17 @@
   * [Vembu BDR suite](https://www.vembu.com/vembu-bdr-suite/)
   * Zetta backup & recovery
   * Infrascale backup
+
+## Monitoring
+  * New Relic
+  * Data Dog
+  * Appdynamics
+  * Solarwinds
+  * Prometheus
+  * Nagios
+  * Icinga
+  * Pagerduty
+  * Splunk & Logentries
 ## Why Failed
   * http://startupgraveyard.io/
 
