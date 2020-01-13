@@ -43,6 +43,9 @@
   * https://predictionio.apache.org/
   * https://cloud.google.com/ml-engine/
 
+## web domain
+  * https://bigdomain.my/
+
 ## Image manipulation
   * https://www.remove.bg/
 
