@@ -1,4 +1,7 @@
-
+## Tech Developers
+  * https://central.mymagic.my/resource/frontend/index/brand?keyword=&cat[0]=other.development-agency
+  * https://profile.mymagic.my
+  * https://techie.my/
 
 ## online education
   * https://www.youtube.com/watch?v=3nH1eidqc-Y
