@@ -92,17 +92,22 @@
   * https://trello.com/
   * https://www.pivotaltracker.com/
 
-## Ecosystem builder tool
+## Ecosystem builder digital tool
   * https://www.metabeta.com/
   * https://www.startupcommons.org 
   * http://f6s.com/
-  * https://tracxn.com/
   * https://ramenlife.co/
   * https://kitesrm.com/
   * https://www.skipsolabs.com/
 
 ## SE impact measurement
   * https://www.sopact.com/
+
+## Ecosystem Data 
+  * https://www.cbinsights.com/
+  * https://tracxn.com/
+  * https://www.crunchbase.com/
+  * https://www.statista.com/
 
 ## List of Disruptive Tech
   * marketplace
