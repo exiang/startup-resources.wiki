@@ -6,10 +6,6 @@
 ## SE Specific
   * [SocialUp Design thinking](http://toolkit.designthinking-socialup.eu/en/1-home)
 
-## Impact Measurement
-  * https://socialsuitehq.com/
-  * https://www.sopact.com/
-
 ## online education
   * https://www.youtube.com/watch?v=3nH1eidqc-Y
   * [Startup commons online courses for Ecosystem Developers](https://startupcommons.mykajabi.com/products/growth-academy-for-support-providers)
@@ -111,6 +107,7 @@
   * https://www.skipsolabs.com/
 
 ## SE impact measurement
+  * https://socialsuitehq.com/
   * https://www.sopact.com/
 
 ## Ecosystem Data 
