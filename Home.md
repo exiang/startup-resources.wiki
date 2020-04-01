@@ -94,6 +94,10 @@
   * [Magic cauldron](http://www.catb.org/~esr/writings/magic-cauldron/magic-cauldron.html#toc3)
   * http://open-advice.org/Open-Advice.pdf
 
+## Online Meeting / Live Stream
+  * https://streamyard.com/
+  * https://zoom.us/
+
 ## Project Management
   * https://trello.com/
   * https://www.pivotaltracker.com/
