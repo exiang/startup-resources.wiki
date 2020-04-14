@@ -92,6 +92,7 @@
 
 ## Open Source
   * [Magic cauldron](http://www.catb.org/~esr/writings/magic-cauldron/magic-cauldron.html#toc3)
+  * https://opensource.guide/
   * http://open-advice.org/Open-Advice.pdf
 
 ## Online Meeting / Live Stream
