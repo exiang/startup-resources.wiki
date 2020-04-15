@@ -1,3 +1,6 @@
+## Deep Tech
+  * https://www.sginnovate.com/
+
 ## Tech Developers
   * https://central.mymagic.my/resource/frontend/index/brand?keyword=&cat[0]=other.development-agency
   * https://profile.mymagic.my
