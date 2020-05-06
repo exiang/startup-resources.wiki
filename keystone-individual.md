@@ -16,6 +16,7 @@
   * [Mazlan Abbas](https://www.facebook.com/mazlan)
 ### Maker
   * Shee Tze Jin
+  * Sam Ng
 ### Drone
   * How Yong Guan
   * Richard Ker
@@ -25,3 +26,5 @@
 ### AI
 ### Big Data
   * Lau Cher Han
+### Mobile App
+### Blockchain
