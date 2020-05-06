@@ -1,6 +1,8 @@
 ## Keystone Individual
 ### Robotic
   * [Dr. Hanafiah Yussof](https://hanafiahyussof.wordpress.com/biography/)
+### IOT
+  * [Mazlan Abbas](https://www.facebook.com/mazlan)
 
 ## Deep Tech
   * https://www.sginnovate.com/
