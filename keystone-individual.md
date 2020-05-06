@@ -72,6 +72,11 @@
   * Lee Zhi Eng
 
 ### STEM Education
+  * Professor Rajesh Nair
+
+### Computer Vision
+  * Prof Wong Ya Ping
+  * Albert (Glueck)
 
 ### Bumi Entrepreneur
   * Arief Imran (SERV)
