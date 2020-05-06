@@ -66,6 +66,7 @@
   * Hasnul hadi Samsudin 
   * Hilmy Abdul Rahim
   * Sherman Chin
+  * Lee Zhi Eng
 
 ### STEM Education
 
@@ -80,3 +81,6 @@
 
 ### SME Transformation
   * Elton Kuah
+
+### Installation Art
+  * Linyew Cheang
