@@ -1,19 +1,4 @@
-## Keystone Individual
-### Robotic
-  * [Dr. Hanafiah Yussof](https://hanafiahyussof.wordpress.com/biography/)
-  * Wai Kennedy
-  * Che Fai Yeong
-### Autonomous
-### IOT
-  * [Mazlan Abbas](https://www.facebook.com/mazlan)
-### Maker
-  * Shee Tze Jin
-### Drone
-  * How Yong Guan
-  * Richard Ker
-### SpaceTech
-### NanoTech
-### Quantum Computing
+
 
 ## Deep Tech
   * https://www.sginnovate.com/
@@ -173,6 +158,23 @@
     * how to make money
     * once it figure out all 3 things, it cease being a startup and become a real business
   * a company design to grow fast. being newly founded does not make a company a startup. nor is it necessary for startup to work on technology, or take venture funding, or have some sort of exit. the only essential thing is growth. - paul graham (y combinator founder)
+
+## Keystone Individual
+### Robotic
+  * [Dr. Hanafiah Yussof](https://hanafiahyussof.wordpress.com/biography/)
+  * Wai Kennedy
+  * Che Fai Yeong
+### Autonomous
+### IOT
+  * [Mazlan Abbas](https://www.facebook.com/mazlan)
+### Maker
+  * Shee Tze Jin
+### Drone
+  * How Yong Guan
+  * Richard Ker
+### SpaceTech
+### NanoTech
+### Quantum Computing
 
 ## My publications
   * [uni should churn out industry ready programmer](uni-industry-ready-programmer)
