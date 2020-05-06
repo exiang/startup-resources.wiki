@@ -1,3 +1,7 @@
+## Keystone Individual
+### Robotic
+  * [Dr. Hanafiah Yussof](https://hanafiahyussof.wordpress.com/biography/)
+
 ## Deep Tech
   * https://www.sginnovate.com/
 
