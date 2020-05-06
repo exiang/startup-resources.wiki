@@ -26,6 +26,7 @@
   * [Dr. Hanafiah Yussof](https://hanafiahyussof.wordpress.com/biography/)
   * Wai Kennedy
   * Che Fai Yeong
+  * Darween Reza (MyCRO)
 ### Autonomous
 ### IOT
   * [Mazlan Abbas](https://www.facebook.com/mazlan)
