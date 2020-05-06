@@ -1,8 +1,19 @@
 ## Keystone Individual
 ### Robotic
   * [Dr. Hanafiah Yussof](https://hanafiahyussof.wordpress.com/biography/)
+  * Wai Kennedy
+  * Che Fai Yeong
+### Autonomous
 ### IOT
   * [Mazlan Abbas](https://www.facebook.com/mazlan)
+### Maker
+  * Shee Tze Jin
+### Drone
+  * How Yong Guan
+  * Richard Ker
+### SpaceTech
+### NanoTech
+### Quantum Computing
 
 ## Deep Tech
   * https://www.sginnovate.com/
