@@ -84,3 +84,7 @@
 
 ### Installation Art
   * Linyew Cheang
+
+### Hydroponics
+  * Philip Loo
+  * Francis Chuah
