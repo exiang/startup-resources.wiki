@@ -28,6 +28,7 @@
   * Che Fai Yeong
   * Darween Reza (MyCRO)
 ### Autonomous
+  * Vivan Raj
 ### IOT
   * [Mazlan Abbas](https://www.facebook.com/mazlan)
 ### Maker
