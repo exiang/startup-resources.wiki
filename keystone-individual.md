@@ -48,8 +48,10 @@
   * Lau Cher Han
 
 ### Mobile App
+  * Tan Aik Keong
 
 ### Blockchain
+  * Tan Ji Sheng
 
 ### Chatbot
 
@@ -88,3 +90,5 @@
 ### Hydroponics
   * Philip Loo
   * Francis Chuah
+
+### Logistic
