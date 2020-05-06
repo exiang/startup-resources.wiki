@@ -9,7 +9,7 @@
   * Feng Lim
   * Malcolm Bocao
 
-### Inventor
+### Malaysia Inventor
   * Robest Yong
   * Jimmy Lai
 
@@ -77,3 +77,6 @@
 
 ### Venture Builder
   * [Ben Lim](https://www.facebook.com/BenLim90) (NEXEA)
+
+### SME Transformation
+  * Elton Kuah
