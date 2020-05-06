@@ -8,6 +8,20 @@
   * Heislyc
   * Feng Lim
   * Malcolm Bocao
+
+### Inventor
+  * Robest Yong
+  * Jimmy Lai
+
+### Social Enterprise
+  * Daniel Loy
+  * Yasmin Rasyid
+  * David Lim
+  * Wan Dazriq
+
+### Hackathon
+  * Daren Tan
+  * Yok Tien
 ### Robotic
   * [Dr. Hanafiah Yussof](https://hanafiahyussof.wordpress.com/biography/)
   * Wai Kennedy
@@ -52,3 +66,14 @@
   * Hasnul hadi Samsudin 
   * Hilmy Abdul Rahim
   * Sherman Chin
+
+### STEM Education
+
+### Bumi Entrepreneur
+  * Arief Imran (SERV)
+  * Muhd Raden Anwar (Wahdah)
+  * Amir Fazwan Osman (Runcloud)
+  * Muhamad Nasir (Jom Parking)
+
+### Venture Builder
+  * [Ben Lim](https://www.facebook.com/BenLim90) (NEXEA)
