@@ -11,6 +11,9 @@
   * Retrain failed applicants
   * Improve transparency on the selection process like tell application the reason not being selected
 
+## Corporate Innovation
+  * Democratize it so anyone can post any challenge and be matched by any idea
+
 ## Community
   * Makes Community driven makerspace happen
 
