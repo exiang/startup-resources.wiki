@@ -170,6 +170,7 @@ Where to source for tech developers
   * [Books to read for people in the ecosystem](books-to-read-in-ecosystem)
   * [Programming vs football team](programming-vs-football)
   * [Ecosystem is more about biology than engineering](Ecosystem-is-more-about-biology-than-engineering)
+  * [Where to find a coder](Where-to-find-a-coder)
   * [Solo Founder](solo-founder)
   * [Snippet of Thought](Snippet-of-Thought)
   * [Things MaGIC should do](Things-MaGIC-should-do)
