@@ -160,7 +160,7 @@
   * a company design to grow fast. being newly founded does not make a company a startup. nor is it necessary for startup to work on technology, or take venture funding, or have some sort of exit. the only essential thing is growth. - paul graham (y combinator founder)
 
 ## Compiled List
-[keystone individual](keystone-individual)
+  * [keystone individual](keystone-individual)
 
 ## My publications
   * [Startup Handbook](startup-handbook)
