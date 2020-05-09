@@ -1,5 +1,5 @@
 ## Author note
-There's no lack of events and programs run by community, private corporate or government in Malaysia startup ecosystem. Infact, they are getting more and more over years. However, I see a lack of written content that can help a newcomer understand the ecosystem in a step-by-step guide kind of format. Without a map to navigate, newbie or aspiring entrepreneur felt lost in the sea of events. 
+There's no lack of events and programs run by community, private corporate or government in Malaysia startup ecosystem. Infact, it is getting more and more over the years. However, I see a lack of written content that can help a newcomer understand the ecosystem in a step-by-step guide kind of format. Without a map to navigate, newbie or aspiring entrepreneur felt lost in the sea of events. 
 
 I tried to reason why there's none and thinking it could due to emphasize of 'Do Action than Talk' culture which I am totally agree to. As a programmer, I too understand the important of documentation. I hope this handbook will serve as a documentation for people in the ecosystem. Ecosystem developer and community builder can use content here as a guide to help one understand the ecosystem better, and is welcome to improve this content with an open source spirit.
 
