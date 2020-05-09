@@ -144,3 +144,26 @@ https://opensource.com/article/20/2/why-developers-code-night?sc_cid=70160000001
 ## Why Charity should transform into SE
 ![image](https://user-images.githubusercontent.com/5336690/81461253-1edfba00-91dd-11ea-9d19-680be368bf98.png)
 
+## Coding is for everyone as long as you speak english
+All u needs is the spirit to learn whatever is needed to make thing happen, the rest are just excuses to me
+
+https://www.wired.com/story/coding-is-for-everyoneas-long-as-you-speak-english/
+
+## My mentorship journey in MaGIC
+i did 45 mentorship sessions in year 2018 and 26 more last year (not including those ad hoc advice requests came in from whatsapp or phone).
+
+Base on these sessions, i am glad to conclude that entrepreneurs are more open to share their idea now compared to the past. They also have better understanding on the validation stage (I show https://bit.ly/magic-startup-stages to all my new mentee as a guide for their upcoming adventurous journey).
+
+My wish for year 2020, mentees do not come to me and say: 'I have this idea but bla bla bla...'. Instead, they will say 'I have this MVP but bla bla bla...'. We need this kind of can-do and action base culture to move forward.
+
+I believe Lean Startup Malaysia FB group run by my colleague KarSin Ng (she is also one of our top mentor) would definitely helps in making this happen. https://www.facebook.com/groups/leanstartupmalaysia/
+
+Btw, congrats Hasbullah (https://central.mymagic.my/mentor/private/selectSlot/1813…) as the top mentor for year 2019, conducted total of 46 sessions. Good jobs bro!
+
+With this I also likes to thank our existing external mentors for contributing their time giving back to this ecosystem voluntarily without being paid. Your contributions is important and will be remembered.
+
+## How to innovate politics
+politic is boring, but this will be fun - be at the forefront of democratic innovation and citizen empowerment and engagement.
+
+https://www.sortitionfoundation.org/
+
