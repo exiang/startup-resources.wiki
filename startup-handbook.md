@@ -21,10 +21,10 @@
 * Traction
 * For Ideation Stage Startup
 * For Validation Stage Startup
-For Development Stage Startup
-For Efficiency Stage Startup
-For Growth Stage Startup
-For Mature Stage Startup
+* For Development Stage Startup
+* For Efficiency Stage Startup
+* For Growth Stage Startup
+* For Mature Stage Startup
 
 ## Persona
 * For Entrepreneur
