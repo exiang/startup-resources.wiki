@@ -178,3 +178,4 @@ Where to source for tech developers
   * [Real funnel for tech startup](Real-funnel-for-tech-startup)
   * [Differentiate startup and traditional business](Differentiate-startup-and-traditional-business)
   * [10x Developer](10x-developer)
+  * [We need community base makerspace](We-need-community-base-makerspace)
