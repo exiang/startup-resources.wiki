@@ -10,3 +10,6 @@ TBH, as coder, I hate to deal with human, but my job now is all about connecting
 
 ![image](https://user-images.githubusercontent.com/5336690/81460622-269d5f80-91d9-11ea-81fd-e241255d92b8.png)
 ![image](https://user-images.githubusercontent.com/5336690/81460623-2ac97d00-91d9-11ea-987e-21ae7f3d17bc.png)
+
+### Glass box theory
+Source: https://trendwatching.com/quarterly/2017-09/glass-box-brands/?fbclid=IwAR3dOCmt2p-p-iMmVgWyB-da_f3UzvvtNvWX26hmXF326W3scKspiXe1D-4
