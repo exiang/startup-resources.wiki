@@ -70,6 +70,8 @@ well.. this argument is not new and will never end. time to play my favorite red
 ![image](https://user-images.githubusercontent.com/5336690/81460921-fa82de00-91da-11ea-9691-29572141f609.png)
 
 ## Everyone is a born innovator
+![image](https://user-images.githubusercontent.com/5336690/81461012-a298a700-91db-11ea-85ec-9d6a2cf2d8cf.png)
+
 you’ve grown up, learned about the world, and become a self-sufficient adult. Learning to innovate is really re-learning your natural child-like wonder and curiosity about everything.
 
 https://killerinnovations.com/july-5th/?fbclid=IwAR2veUmE6bWNPA2nub0v6rQHXxJ6ctY7_1L-SAL-6dfvDRDbq6niWN_bHc0
@@ -80,3 +82,49 @@ https://killerinnovations.com/july-5th/?fbclid=IwAR2veUmE6bWNPA2nub0v6rQHXxJ6ctY
 Serendipity is the keyword here to build a successful innovation ecosystem. Hence, R&D is not something you can easily measure with KPI and control with budgeting.
 
 https://www.trychameleon.com/blog/how-to-create-serendipity-at-your-startup?fbclid=IwAR3JRFzpttLZAR1MpUu2ioIsJQ7rYetBp8Suw1Z6841DWKunnNebPfKhyrY
+
+## Knowledge or commonsense?
+![image](https://user-images.githubusercontent.com/5336690/81461073-fc00d600-91db-11ea-82db-133c180bdf55.png)
+
+## Social Up Design thinking toolkit
+Social up open source their design thinking toolkit to help social enterprise innovate.
+
+http://toolkit.designthinking-socialup.eu/en/training-area
+
+Start with Workshop Guideline (http://toolkit.designthinking-socialup.eu/…/Workshop_guidel…)
+
+The produced outputs using this toolkit is as comprehensive as what PMP covers.
+== prepare ==
+- introductory presentation
+- stakeholder map (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
+- challenge framework (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
+- challenge roadmap (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
+- project success factors (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
+
+== discover ==
+- context map (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
+- culture probe
+- persona map (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
+- customer journey map (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
+
+== define ==
+- research affinity map (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
+- how might we statement card (http://toolkit.designthinking-socialup.eu/…/A0-Dimention_So…)
+- vision cards (http://toolkit.designthinking-socialup.eu/…/SocialUP_1.14_V…)
+
+== develop ==
+- idea first-burst map (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
+- thinking wrong excercise
+- brain writing cards
+- idea cards (http://toolkit.designthinking-socialup.eu/…/SocialUP_1.18_I…)
+- concept priority map (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
+- stakeholder value map (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
+
+== deliver ==
+- storeyboard (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
+- desktop models
+- prototyping tools
+- role-play acting
+- future journey map
+- social biz canvas (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
+- concept canvas (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
