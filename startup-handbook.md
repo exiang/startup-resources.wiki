@@ -62,7 +62,7 @@
 * For Indonesia
 
 ## Cluster
-Fintech
+* Fintech
 * Healthcare
 * Agrotech
 * Smartcity
