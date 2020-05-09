@@ -1,3 +1,6 @@
+## Tech
+  * Deeptech
+
 ## Social Enterprise
   * Transform donation base charity organization into Social Enterprise
 
