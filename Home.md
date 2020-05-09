@@ -182,3 +182,4 @@ Where to source for tech developers
   * [10x Developer](10x-developer)
   * [We need community base makerspace](We-need-community-base-makerspace)
   * [Startup is all about getting hand dirty](Startup-is-all-about-getting-hand-dirty)
+  * [IDE vs SME](IDE-vs-SME)
