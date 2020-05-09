@@ -1,19 +1,19 @@
 ## Tech
-  * Deeptech
+  * Drive Deeptech scene
 
 ## Social Enterprise
   * Transform donation base charity organization into Social Enterprise
 
 ## Academy
-  * Guided learning path that's more connected
+  * Implement guided learning path that's more connected
 
 ## Accelerator
   * Retrain failed applicants
-  * Transparency on the selection and reason not being selected
+  * Improve transparency on the selection process like tell application the reason not being selected
 
 ## Community
-  * Community driven makerspace 
+  * Makes Community driven makerspace happen
 
 ## Others
-  * Sandbox
-  * Community initiative to overcome stage fright
+  * Get Sandbox up and running
+  * Run community initiative to overcome stage fright
