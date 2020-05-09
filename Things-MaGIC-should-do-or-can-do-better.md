@@ -3,6 +3,7 @@
 
 ## Social Enterprise
   * Transform donation base charity organization into Social Enterprise
+  * Transform Social Enterprise to tech base social enterprise so it can be scale
 
 ## Academy
   * Implement guided learning path that's more connected
