@@ -68,3 +68,15 @@ word from my mentor: an entrepreneur is a risk taker and also opportunity seeker
 well.. this argument is not new and will never end. time to play my favorite red alert game: Soviet Union vs the Allied
 
 ![image](https://user-images.githubusercontent.com/5336690/81460921-fa82de00-91da-11ea-9691-29572141f609.png)
+
+## Everyone is a born innovator
+you’ve grown up, learned about the world, and become a self-sufficient adult. Learning to innovate is really re-learning your natural child-like wonder and curiosity about everything.
+
+https://killerinnovations.com/july-5th/?fbclid=IwAR2veUmE6bWNPA2nub0v6rQHXxJ6ctY7_1L-SAL-6dfvDRDbq6niWN_bHc0
+
+## Serendipity
+![image](https://user-images.githubusercontent.com/5336690/81460988-7d0b9d80-91db-11ea-95e4-d5a353266ed4.png)
+
+Serendipity is the keyword here to build a successful innovation ecosystem. Hence, R&D is not something you can easily measure with KPI and control with budgeting.
+
+https://www.trychameleon.com/blog/how-to-create-serendipity-at-your-startup?fbclid=IwAR3JRFzpttLZAR1MpUu2ioIsJQ7rYetBp8Suw1Z6841DWKunnNebPfKhyrY
