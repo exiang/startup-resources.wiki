@@ -13,3 +13,18 @@ TBH, as coder, I hate to deal with human, but my job now is all about connecting
 
 ### Glass box theory
 Source: https://trendwatching.com/quarterly/2017-09/glass-box-brands/?fbclid=IwAR3dOCmt2p-p-iMmVgWyB-da_f3UzvvtNvWX26hmXF326W3scKspiXe1D-4
+
+### Gossip in the ecosystem
+The Rainforest, Tool #5: Create Social Feedback Loops, pg 214
+
+The term 'gossip' sounds pejorative. But it is extremely valuable in social settings. You know that if you perform badly, people will hear about it. Scientist have shown how members of group will spend irrationally high resources to engage in 'altruistic punishment' against violators of social norms. We are wired to enforce the unwritten rules of our societies, even if it costs us.
+
+xxx
+
+Regional Advantage, pg 116.
+The role of gossip for sharing valuable information in the early years of Silicon Valley, and the lack of such gossip in Boston, was described by Annalee Saxenian.
+
+xxx
+
+Blind, an anonymous workplace community app that has served as a virtual water cooler for many in Silicon Valley since its launch in 2015 
+https://play.google.com/store/apps/details?id=com.teamblind.blind&fbclid=IwAR2_brItV6_00n6D3cHGMD0kDCoH8_j6DsMi3PI9uPPqPsu0omi0X8SZOt0
