@@ -26,4 +26,4 @@ The rainforest concept does not come naturally to many leaders. With elections a
 
 7. We measure the health of a Rainforest by watching the waves, not just the atom or the overall ocean. The flow-form model -- based on robust biological systems emphasizes the velocity of ideas, capital and talent flowing in a system. Lowering social barriers is like opening arteries to accelerate their flow.
 
-- The Rainforest by Victor W. Hwang
+from The Rainforest by Victor W. Hwang
