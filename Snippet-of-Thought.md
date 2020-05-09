@@ -1,4 +1,4 @@
-### Connecting boxes or people?
+## Connecting boxes or people?
 
 Daniel Cerventus Lim asked me very good question: what I like about the Rainforest book and I replied what i learnt:
 
@@ -11,10 +11,10 @@ TBH, as coder, I hate to deal with human, but my job now is all about connecting
 ![image](https://user-images.githubusercontent.com/5336690/81460622-269d5f80-91d9-11ea-81fd-e241255d92b8.png)
 ![image](https://user-images.githubusercontent.com/5336690/81460623-2ac97d00-91d9-11ea-987e-21ae7f3d17bc.png)
 
-### Glass box theory
+## Glass box theory
 Source: https://trendwatching.com/quarterly/2017-09/glass-box-brands/?fbclid=IwAR3dOCmt2p-p-iMmVgWyB-da_f3UzvvtNvWX26hmXF326W3scKspiXe1D-4
 
-### Gossip in the ecosystem
+## Gossip in the ecosystem
 The Rainforest, Tool #5: Create Social Feedback Loops, pg 214
 
 The term 'gossip' sounds pejorative. But it is extremely valuable in social settings. You know that if you perform badly, people will hear about it. Scientist have shown how members of group will spend irrationally high resources to engage in 'altruistic punishment' against violators of social norms. We are wired to enforce the unwritten rules of our societies, even if it costs us.
@@ -28,3 +28,30 @@ xxx
 
 Blind, an anonymous workplace community app that has served as a virtual water cooler for many in Silicon Valley since its launch in 2015 
 https://play.google.com/store/apps/details?id=com.teamblind.blind&fbclid=IwAR2_brItV6_00n6D3cHGMD0kDCoH8_j6DsMi3PI9uPPqPsu0omi0X8SZOt0
+
+## Should we clone the Silicon Valley?
+
+Rather than creating more clones of the Valley, leaders should focus on the creation of systems that foster diversity, trust, normative rules and extra-rational motivations.
+
+These systems do not necessarily have to involve the latest web startups or the 'next big thing'. Anastomosis can come in a variety of shapes and sizes.
+
+## Why you should not afraid to share idea
+![image](https://user-images.githubusercontent.com/5336690/81460749-e7bbd980-91d9-11ea-9426-ee706d049959.png)
+
+## Veil of ignorance
+
+The friction of getting deals done here is faster. You dont lawyer everything to the nth degree. If you negotiate with a New York law firm, they want to negotiate every detail. They are probably right on legalities, but you can spend hours and days to get everything right. But here, basically, you get it mostly right and then move on. Everything is done with a handshake in the Valley. If it's failure, no one cares. If it succeeds, then everyone is happy.
+
+xxx
+
+The economic function of Trust (Social Capital) is to reduce the transaction costs associated with formal coordination mechanisms like contracts, hierarchies, bureaucratic rules, and the like... No contract can possibly specify every contingency that may arise between the parties;
+
+xxx
+
+There is a big difference when i talk with entrepreneurs in California and those in Midwest. In California, people are generally willing to share a lot about their ideas. In the midwest, entrepreneurs who seek me out for advice are often not willing to tell me anything about what they are doing. They are so afraid of sharing that they end up hurting themselves.
+
+xxx
+
+This is not to say that ideas are not stolen in Rainforests. Or course they are. However, there is a penalty for violations of trust. When a VC forwards a biz plan to another VC, there is the social expectation by all parties that the entrepreneur who wrote that plan has previously approved that transfer. The expectation is maintained in part bcs one might be on the other side of the table tomorrow - today's VC could be tomorrow's entrepreneur.
+
+'Veil of ignorance' - you never know which side you will be on.
