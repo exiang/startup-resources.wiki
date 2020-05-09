@@ -3,6 +3,8 @@ There's no lack of events and programs run by community, private corporate or go
 
 I tried to reason why there's none and thinking it could due to emphasize of 'Do Action than Talk' culture which I am totally agree to. As a programmer, I too understand the important of documentation. I hope this handbook will serve as a documentation for people in the ecosystem. Ecosystem developer and community builder can use content here as a guide to help one understand our ecosystem better, and is welcome to improve this content with an open source spirit.
 
+by Tan Yee Siang
+
 ## Getting Started
 * Startup - vs businesses, scalable, innovation
 * Social Enterprise
