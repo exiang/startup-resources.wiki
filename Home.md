@@ -184,3 +184,4 @@ Where to source for tech developers
   * [Startup is all about getting hand dirty](Startup-is-all-about-getting-hand-dirty)
   * [IDE vs SME](IDE-vs-SME)
   * [How can I get into the Startup ecosystem](How-can-i-get-into-the-startup-ecosystem)
+  * [Fear of idea get stolen](Fear-of-idea-get-stolen)
