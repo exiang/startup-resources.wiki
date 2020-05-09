@@ -176,3 +176,4 @@ Where to source for tech developers
   * [Where to find a coder](Where-to-find-a-coder)
   * [Great Founders are game developer too](Great-founder-are-game-developer-too)
   * [Real funnel for tech startup](Real-funnel-for-tech-startup)
+  * [Differentiate startup and traditional business](Differentiate-startup-and-traditional-business)
