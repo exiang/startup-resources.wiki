@@ -7,5 +7,10 @@
 ## Academy
   * Guided learning path that's more connected
 
+## Accelerator
+  * Retrain failed applicants
+  * Transparency on the selection and reason not being selected
+
 ## Others
   * Sandbox
+  * Community initiative to overcome stage fright
