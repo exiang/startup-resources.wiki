@@ -1,4 +1,3 @@
-## Keystone Individual
 ### Ecosystem Development
   * Valto
   * Oscar
