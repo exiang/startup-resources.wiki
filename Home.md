@@ -164,7 +164,7 @@
 
 ## My publications
   * [Startup Handbook](startup-handbook)
-  * [Malaysia Gig Economy?](malaysia-gig-economy)
-  * [University should churn out industry ready programmer](uni-industry-ready-programmer)
+  * [Malaysia Gig Economy](malaysia-gig-economy)
+  * [University should churn out industry ready programmer?](uni-industry-ready-programmer)
   * [Books to read for people in the ecosystem](books-to-read-in-ecosystem)
   * [Programming vs football team](programming-vs-football)
