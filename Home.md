@@ -171,6 +171,7 @@ Where to source for tech developers
   * [Programming vs football team](programming-vs-football)
   * [Ecosystem is more about biology than engineering](Ecosystem-is-more-about-biology-than-engineering)
   * [Where to find a coder](Where-to-find-a-coder)
+  * [Great Founders are game developer too](Great-founder-are-game-developer-too)
   * [Solo Founder](solo-founder)
   * [Snippet of Thought](Snippet-of-Thought)
   * [Things MaGIC should do](Things-MaGIC-should-do)
