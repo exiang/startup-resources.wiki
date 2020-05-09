@@ -55,3 +55,16 @@ xxx
 This is not to say that ideas are not stolen in Rainforests. Or course they are. However, there is a penalty for violations of trust. When a VC forwards a biz plan to another VC, there is the social expectation by all parties that the entrepreneur who wrote that plan has previously approved that transfer. The expectation is maintained in part bcs one might be on the other side of the table tomorrow - today's VC could be tomorrow's entrepreneur.
 
 'Veil of ignorance' - you never know which side you will be on.
+
+Political Theory: https://www.youtube.com/watch?v=5-JQ17X6VNg&fbclid=IwAR0Txk1SSkAg7YZheK0D296Oh0v6Nskbbcdie2vBitxT1UxnnE489zA2NNA
+
+## Build the best team
+Thanks to covid, read some post about conflict between a boss and his employees.
+
+steal a slide from Startup Commons, that's bcs the boss is A while his employees are B. Not everyone works for dream, there are people with commitment and need to work for money.
+
+word from my mentor: an entrepreneur is a risk taker and also opportunity seeker. when make money, he don't have to share with the employee; and when loss money, so he gotto take it as well.
+
+well.. this argument is not new and will never end. time to play my favorite red alert game: Soviet Union vs the Allied
+
+![image](https://user-images.githubusercontent.com/5336690/81460921-fa82de00-91da-11ea-9691-29572141f609.png)
