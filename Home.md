@@ -161,17 +161,17 @@ Where to source for tech developers
   * a company design to grow fast. being newly founded does not make a company a startup. nor is it necessary for startup to work on technology, or take venture funding, or have some sort of exit. the only essential thing is growth. - paul graham (y combinator founder)
 
 ## Compiled List
-  * [keystone individual](keystone-individual)
+  * [keystone individual](Keystone-Individual)
 
 ## My publications
-  * [Startup Handbook](startup-handbook)
-  * [Malaysia Gig Economy](malaysia-gig-economy)
-  * [University should churn out industry ready programmer?](uni-industry-ready-programmer)
-  * [Books to read for people in the ecosystem](books-to-read-in-ecosystem)
-  * [Programming vs football team](programming-vs-football)
-  * [Solo Founder](solo-founder)
+  * [Startup Handbook](Startup-Handbook)
+  * [Malaysia Gig Economy](Malaysia-gig-economy)
+  * [University should churn out industry ready programmer?](University-industry-ready-programmer)
+  * [Books to read for people in the ecosystem](Books-to-read-in-ecosystem)
+  * [Programming vs football team](Programming-vs-Football)
+  * [Solo Founder](Solo-Founder)
   * [Snippet of Thought](Snippet-of-Thought)
-  * [Things MaGIC should do](Things-MaGIC-should-do)
+  * [Things MaGIC should do](Things-MaGIC-should-do-or-can-do-better)
 
 ## Ministry of Startup
   * [Ecosystem is more about biology than engineering](Ecosystem-is-more-about-biology-than-engineering)
