@@ -169,6 +169,7 @@ Where to source for tech developers
   * [University should churn out industry ready programmer?](uni-industry-ready-programmer)
   * [Books to read for people in the ecosystem](books-to-read-in-ecosystem)
   * [Programming vs football team](programming-vs-football)
+  * [Ecosystem is more about biology than engineering](Ecosystem-is-more-about-biology-than-engineering)
   * [Solo Founder](solo-founder)
   * [Snippet of Thought](Snippet-of-Thought)
   * [Things MaGIC should do](Things-MaGIC-should-do)
