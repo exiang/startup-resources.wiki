@@ -171,3 +171,4 @@ Where to source for tech developers
   * [Programming vs football team](programming-vs-football)
   * [Solo Founder](solo-founder)
   * [Snippet of Thought](Snippet-of-Thought)
+  * [Things MaGIC should do](Things-MaGIC-should-do)
