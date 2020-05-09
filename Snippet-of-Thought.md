@@ -94,6 +94,7 @@ http://toolkit.designthinking-socialup.eu/en/training-area
 Start with Workshop Guideline (http://toolkit.designthinking-socialup.eu/…/Workshop_guidel…)
 
 The produced outputs using this toolkit is as comprehensive as what PMP covers.
+
 == prepare ==
 - introductory presentation
 - stakeholder map (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
@@ -128,3 +129,18 @@ The produced outputs using this toolkit is as comprehensive as what PMP covers.
 - future journey map
 - social biz canvas (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
 - concept canvas (http://toolkit.designthinking-socialup.eu/…/SocialUP_Tools_…)
+
+## Why developer like to code at night
+people who "produce stuff" tend to adhere to the maker's schedule
+
+That's what I m doing now. Shielding my developers from distraction so they can be productive.
+
+Not everyone understand how developers work, it is the duty of manager to manage this. That's also why the industry invented the idea of scrum master.
+
+I avoid coding at least 2 hrs before sleep now. I find it helps ensuring better quality sleep.
+
+https://opensource.com/article/20/2/why-developers-code-night?sc_cid=7016000000127ECAAY&fbclid=IwAR0CBr6Oh5rZ4n9m3FMSduOSdHfFV9iRfanfVcXxIgkmo_oXd3Xphb8PuFw
+
+## Why Charity should transform into SE
+![image](https://user-images.githubusercontent.com/5336690/81461253-1edfba00-91dd-11ea-9d19-680be368bf98.png)
+
