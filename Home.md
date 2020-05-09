@@ -170,3 +170,4 @@ Where to source for tech developers
   * [Books to read for people in the ecosystem](books-to-read-in-ecosystem)
   * [Programming vs football team](programming-vs-football)
   * [Solo Founder](solo-founder)
+  * [Snippet of Thought](Snippet of Thought)
