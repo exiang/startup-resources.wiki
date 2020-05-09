@@ -15,7 +15,7 @@ Where to source for tech developers
 ## SE Specific
   * [SocialUp Design thinking](http://toolkit.designthinking-socialup.eu/en/1-home)
 
-## online education
+## Online Learning
   * https://www.youtube.com/watch?v=3nH1eidqc-Y
   * [Startup commons online courses for Ecosystem Developers](https://startupcommons.mykajabi.com/products/growth-academy-for-support-providers)
   * [Startup commons online courses for Business Builder](https://startupcommons.mykajabi.com/products/growth-academy-for-business-builders)
