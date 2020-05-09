@@ -169,3 +169,4 @@ Where to source for tech developers
   * [University should churn out industry ready programmer?](uni-industry-ready-programmer)
   * [Books to read for people in the ecosystem](books-to-read-in-ecosystem)
   * [Programming vs football team](programming-vs-football)
+  * [Solo Founder](solo-founder)
