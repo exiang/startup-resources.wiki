@@ -11,6 +11,9 @@
   * Retrain failed applicants
   * Transparency on the selection and reason not being selected
 
+## Community
+  * Community driven makerspace 
+
 ## Others
   * Sandbox
   * Community initiative to overcome stage fright
