@@ -171,7 +171,7 @@ Where to source for tech developers
   * [Programming vs football team](Programming-vs-Football)
   * [Solo Founder](Solo-Founder)
   * [Snippet of Thought](Snippet-of-Thought)
-  * [Things MaGIC should do](Things-MaGIC-should-do-or-can-do-better)
+  * [Things MaGIC should do or can do better](Things-MaGIC-should-do-or-can-do-better)
 
 ## Ministry of Startup
   * [Ecosystem is more about biology than engineering](Ecosystem-is-more-about-biology-than-engineering)
