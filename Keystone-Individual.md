@@ -33,6 +33,8 @@
 ### Maker
   * Shee Tze Jin
   * Sam Ng
+  * Johnson Lam
+
 ### Drone
   * How Yong Guan
   * Richard Ker
