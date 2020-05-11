@@ -23,4 +23,4 @@ Measuring it:
   - How Many Customers Leave & How Soon?
 
 ### Traction
-Traction means having a measurable set of customers or users that serves to prove to a potential investor that your startup is "going places".
+Traction means having a measurable set of customers or users that serves to prove to a potential investor that your startup is "going places" and it is enough to approach potential investors.
