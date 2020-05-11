@@ -23,9 +23,6 @@ by Tan Yee Siang
 
 ## Startup Stages
 * [Understanding different stages of startup journey](Startup-Stages)
-* Product Market Fit
-* Leaky bucket
-* Traction
 * For Ideation Stage Startup
 * For Validation Stage Startup
 * For Development Stage Startup
