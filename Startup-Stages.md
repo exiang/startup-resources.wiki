@@ -13,3 +13,12 @@ Lean startup is a methodology for developing businesses and products that aims t
 
 ### Leaky Bucket
 Focusing too heavily on growth before you’ve built something people love leads to the leaky bucket problem (ref: https://blog.ycombinator.com/before-you-grow/)
+
+### Product Market Fit (PMF)
+Product/market fit means being in a good market with a product that can satisfy that market.” Many people interpret PMF as creating a so called minimum viable product that addresses and solves a problem or need that exists.
+
+How to measure it?
+  - Do your Customers Recommend you to Friends?
+  - Do customers care if your company died tomorrow?
+  - How Many Customers Leave & How Soon?
+### Traction
