@@ -6,7 +6,8 @@ Hereby, this is my definition:
 
 * Incorporated not more than 5 years
 * Up to revenue and/or investment size of MYR20mil (since ideation to current stage)
-* Innovation driven and disruptive, technology enabled business
+* Innovation driven and disruptive
+* Technology enabled
 * Scalable business model (Exponential grow)
 
 ![image](https://user-images.githubusercontent.com/5336690/81529381-542d0900-9391-11ea-8d9f-5c18a56de87f.png)
