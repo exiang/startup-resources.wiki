@@ -6,6 +6,10 @@ As founder, knowing which stage of your startup is currently at is important.
 This startup stage journey is believe to be created by Cheryl, the founding CEO of MaGIC in year 2004. I had recreated this in Google Doc as the original source is lost. With help of Syafie and Reshmi, we came out the Bahasa Melayu version as well.
 https://docs.google.com/presentation/d/1wUgcrQPW10qw7nUsMClx2ZDUGlZZ7xSQdEFPQPLf7BA/edit
 
+### Lean Startup Methodology
+Lean startup is a methodology for developing businesses and products that aims to shorten product development cycles and rapidly discover if a proposed business model is viable; this is achieved by adopting a combination of business-hypothesis-driven experimentation, iterative product releases, and validated learning.
+
+> <img src="https://user-images.githubusercontent.com/5336690/81530827-357c4180-9394-11ea-96ca-92b9d9826c56.png" width="50" /> The Lean Startup by Eric Ries
 
 ### Leaky Bucket
 Focusing too heavily on growth before you’ve built something people love leads to the leaky bucket problem (ref: https://blog.ycombinator.com/before-you-grow/)
