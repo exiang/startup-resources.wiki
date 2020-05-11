@@ -22,7 +22,7 @@ by Tan Yee Siang
 * Exit
 
 ## Startup Stages
-* Understanding different stages of startup journey
+* [Understanding different stages of startup journey](Startup-Stages)
 * Product Market Fit
 * Leaky bucket
 * Traction
