@@ -9,6 +9,9 @@ Hereby, this is my definition:
 * Innovation driven and disruptive, technology enabled business
 * Scalable business model (Exponential grow)
 
+![image](https://user-images.githubusercontent.com/5336690/81529381-542d0900-9391-11ea-8d9f-5c18a56de87f.png)
+Image from Startup Commons: [What's a Startup](https://www.startupcommons.org/what-is-a-startup.html)
+
 It's important to know that there still no standardized definition for this term from the industry to date.
 
 The origin of the term "startup" is first appear in Forbes magazine 1976:
