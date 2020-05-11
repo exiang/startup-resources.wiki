@@ -6,7 +6,7 @@ I tried to reason why there's none and thinking it could due to emphasize of 'Do
 by Tan Yee Siang
 
 ## Getting Started
-* [Startup](Startup)
+* [Startup](Handbook:-Startup)
 * Social Enterprise
 * Idea - Ideas are cheap, execution is expensive
 * Startup Weekend
@@ -22,7 +22,7 @@ by Tan Yee Siang
 * Exit
 
 ## Startup Stages
-* [Understanding different stages of startup journey](Startup-Stages)
+* [Understanding different stages of startup journey](Handbook:-Startup-Stages)
 * Product Market Fit
 * Leaky bucket
 * Traction
