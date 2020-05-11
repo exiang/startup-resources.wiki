@@ -17,8 +17,10 @@ Focusing too heavily on growth before you’ve built something people love leads
 ### Product Market Fit (PMF)
 Product/market fit means being in a good market with a product that can satisfy that market.” Many people interpret PMF as creating a so called minimum viable product that addresses and solves a problem or need that exists.
 
-How to measure it?
+Measuring it:
   - Do your Customers Recommend you to Friends?
   - Do customers care if your company died tomorrow?
   - How Many Customers Leave & How Soon?
+
 ### Traction
+Traction means having a measurable set of customers or users that serves to prove to a potential investor that your startup is "going places".
