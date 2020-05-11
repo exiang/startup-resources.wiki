@@ -37,3 +37,8 @@ Startup Genome:
 Tech Nation:
 > A young business venture, under about 5 years old, with innovation at the core of their product or service offering, and plans to rapidly scale. Their business model often aims to be disruptive to incumbent sectors. Startups often share cultural similarities in working practices, conventions and ambition.
 
+## Entrepreneur
+Entrepreneur here in the startup context means startup founders. Unlike the term 'startup', entrepreneur is the individual person who run a startup (company). 
+
+Entrepreneur is a widely misused term, probably because it sounds cool, nowadays insurance/MLM/property/whatsoever agent, Ramli burger seller, freelancer, youtuber & etc all call themselves entrepreneurs.
+![Image](https://user-images.githubusercontent.com/5336690/81529844-49bf3f00-9392-11ea-9d82-b3fbfdc0b138.png)
