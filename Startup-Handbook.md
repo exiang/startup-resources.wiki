@@ -7,19 +7,19 @@ by Tan Yee Siang
 
 ## Getting Started
 * [Startup](Startup)
-* Social Enterprise
-* Idea - Ideas are cheap, execution is expensive
-* Startup Weekend
-* Hackathon
-* Startup Ecosystem
-* Bootstrapping
-* Co Working Space
-* Bootcamp / Pre-Accelerator
-* Accelerator Program
-* Pitching / Demo Day
-* Fund Raising
-* Unicorn
-* Exit
+* [Social Enterprise](Social-Enterprise)
+* [Idea](Idea)
+* [Startup Weekend](Startup-Weekend)
+* [Hackathon](Hackathon)
+* [Startup Ecosystem](Startup-Ecosystem)
+* [Bootstrapping](Bootstrapping)
+* [Co Working Space](Co-Working-Space)
+* [Bootcamp / Pre-Accelerator](Bootcamp-or-Pre-Accelerator)
+* [Accelerator Program](Accelerator)
+* [Pitching / Demo Day](Accelerator-Demo-Day)
+* [Fund Raising](Fund-Raising)
+* [Unicorn](Unicorn)
+* [Exit](Exit)
 
 ## Startup Stages
 * [Understanding different stages of startup journey](Startup-Stages)
