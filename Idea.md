@@ -1,0 +1,1 @@
+Ideas is cheap, execution is expensive
