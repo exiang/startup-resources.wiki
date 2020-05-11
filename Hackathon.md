@@ -1,5 +1,5 @@
 ### What's a Hackathon
-Purpose, format...
+`Purpose, format...`
 
 ### Who should join a Hackathon
 ### How to win a Hackathon
