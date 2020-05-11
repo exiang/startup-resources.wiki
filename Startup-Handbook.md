@@ -6,7 +6,7 @@ I tried to reason why there's none and thinking it could due to emphasize of 'Do
 by Tan Yee Siang
 
 ## Getting Started
-* [Startup](Startup)
+* [Startup](SH-Startup)
 * Social Enterprise
 * Idea - Ideas are cheap, execution is expensive
 * Startup Weekend
