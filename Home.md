@@ -20,6 +20,9 @@ Where to source for tech developers
   * [Startup commons online courses for Ecosystem Developers](https://startupcommons.mykajabi.com/products/growth-academy-for-support-providers)
   * [Startup commons online courses for Business Builder](https://startupcommons.mykajabi.com/products/growth-academy-for-business-builders)
 
+## Digital Nomad
+  * Outside.co
+
 ## International Influencer
   * paul graham
   * Elob Musk
