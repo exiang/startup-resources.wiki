@@ -24,3 +24,9 @@ Measuring it:
 
 ### Traction
 Traction means having a measurable set of customers or users that serves to prove to a potential investor that your startup is "going places" and it is enough to approach potential investors.
+
+### Alternative
+MaGIC Startup journey is not the only one defacto path. Different school has different thought on this and all have very interesting published path that you may like to study and refer to.
+
+#### Startup Development Phases by Startup Commons
+![image](https://user-images.githubusercontent.com/5336690/82048270-f6792380-96e6-11ea-89f7-a19d41036fb3.png)
