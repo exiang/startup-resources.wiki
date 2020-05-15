@@ -30,3 +30,6 @@ MaGIC Startup journey is not the only one defacto path. Different school has dif
 
 #### Startup Development Phases by Startup Commons
 ![image](https://user-images.githubusercontent.com/5336690/82048270-f6792380-96e6-11ea-89f7-a19d41036fb3.png)
+
+#### MOSTI Demand Driven R&D
+![image](https://user-images.githubusercontent.com/5336690/82048565-7b643d00-96e7-11ea-83b5-93c52b8b59be.png)
