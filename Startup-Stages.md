@@ -34,3 +34,6 @@ MaGIC Startup journey is not the only one defacto path. Different school has dif
 #### MOSTI Demand Driven R&D
 ![image](https://user-images.githubusercontent.com/5336690/82048565-7b643d00-96e7-11ea-83b5-93c52b8b59be.png)
 Ref: Page 39 from NEO (New Economic Opportunities) https://www.akademisains.gov.my/neo-new-economic-opportunities-in-sti-based-industries-to-serve-emerging-market/
+
+#### Zero to Maker
+![image](https://user-images.githubusercontent.com/5336690/83227925-d4d46d80-a1b7-11ea-9573-6c0207afb0b5.png)
