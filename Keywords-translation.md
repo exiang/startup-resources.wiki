@@ -14,3 +14,18 @@ Regulatory Sandbox |             | 监管沙盘      |
 Simulation | | 模拟演练 |
 Mentor | | 导师 |
 Milestone |  | 里程碑 |
+Artificial Intelligence | | 人工智能 | 
+IR4 | | 工业革命4.0 |
+Machine Learning | | |
+IOT | | 物联网| 
+Big Data  | | 大数据 |
+Ideation | | | 
+Discover Stage | | |
+Validate Stage | | |  
+Product Development Stage | | |  
+Efficiency Stage | | |  
+Growth Stage | | |
+Mature Stage | | |
+Product Market Fit | | |
+Minimal Viable Product | | |
+Leaky Bucket | | |
