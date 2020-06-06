@@ -10,3 +10,5 @@ Funding    | Dana    | 资金       |
 Venture Capital |     | 风险投资（风投）|
 Regulatory Sandbox |             | 监管沙盘      |
 Simulation | | 模拟演练 |
+Mentor | | 导师 |
+Milestone |  | |
