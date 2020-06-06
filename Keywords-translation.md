@@ -8,8 +8,9 @@ Pitching   |        | 路演        |
 Pitch Deck |        | 融资演示文稿 |
 Demo Day   |        | 演示日          |
 Funding    | Dana    | 资金       |
+Grant | | |
 Venture Capital |     | 风险投资（风投）|
 Regulatory Sandbox |             | 监管沙盘      |
 Simulation | | 模拟演练 |
 Mentor | | 导师 |
-Milestone |  | |
+Milestone |  | 里程碑 |
