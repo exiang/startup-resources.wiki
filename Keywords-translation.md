@@ -5,6 +5,8 @@ Startup Ecosystem | | 初创圈      |
 Deep tech |         | 硬科技      |
 Pitching   |        | 路演        |
 Pitch Deck |        | 融资演示文稿 |
-Demo Day   |        |             |
+Demo Day   |        | 演示日          |
 Funding    | Dana    | 资金       |
 Venture Capital |     | 风险投资（风投）|
+Regulatory Sandbox |             | 监管沙盘      |
+Simulation | | 模拟演练 |
