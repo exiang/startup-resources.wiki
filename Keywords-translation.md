@@ -2,6 +2,7 @@
 |---------|---------|--------------|
 Startup    |        | 初创        |
 Startup Ecosystem | | 初创圈      |
+Founder | | 创办人 |
 Deep tech |         | 硬科技      |
 Pitching   |        | 路演        |
 Pitch Deck |        | 融资演示文稿 |
