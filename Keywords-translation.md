@@ -1,4 +1,4 @@
-| English | Bahasa  |   中文（简体  |
+| English | Bahasa  |   中文（简体） |
 |---------|---------|--------------|
 Startup    |        | 初创        |
 Startup Ecosystem | | 初创圈      |
