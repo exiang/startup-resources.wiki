@@ -1,4 +1,5 @@
-
+## Forming Startup
+  * [Co-Founder Equity Calculator](http://foundrs.com/)
 
 ## Deep Tech
   * https://www.sginnovate.com/
