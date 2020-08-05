@@ -161,6 +161,10 @@ Where to source for tech developers
 
 ## Similar resources
   * https://ycombinator.dev/
+
+## Others
+  * https://stackshare.io/
+
 ## Startup definition
   * a temporary organization designed to search for a repeatable and scalable business model - steve blank (entrepreneur, academic)
   * a company that confused about - dave mcClure (500 startup founder)
@@ -169,6 +173,7 @@ Where to source for tech developers
     * how to make money
     * once it figure out all 3 things, it cease being a startup and become a real business
   * a company design to grow fast. being newly founded does not make a company a startup. nor is it necessary for startup to work on technology, or take venture funding, or have some sort of exit. the only essential thing is growth. - paul graham (y combinator founder)
+
 
 ## Compiled List
   * [keystone individual](Keystone-Individual)
