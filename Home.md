@@ -159,6 +159,8 @@ Where to source for tech developers
   * cloud computing
   * crowd funding
 
+## Similar resources
+  * https://ycombinator.dev/
 ## Startup definition
   * a temporary organization designed to search for a repeatable and scalable business model - steve blank (entrepreneur, academic)
   * a company that confused about - dave mcClure (500 startup founder)
