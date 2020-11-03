@@ -1,5 +1,6 @@
 ## Forming Startup
   * [Co-Founder Equity Calculator](http://foundrs.com/)
+  * [Malaysia Startup friendly company secretary](https://malaysia.acclime.com/startups/)
 
 ## Deep Tech
   * https://www.sginnovate.com/
