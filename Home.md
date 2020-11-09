@@ -12,6 +12,9 @@ Where to source for tech developers
   * https://techie.my/
   * https://makersleague.co
 
+## Business Model
+  * http://www.businessmodelzoo.com/
+
 ## Blockchain
   * https://bitcoinwhoswho.com/
 
