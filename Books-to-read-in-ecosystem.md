@@ -12,6 +12,10 @@ Rainforest is especially important for the people involved in running an ecosyst
 
 Again, books can only teach u that much, walk the talk is still vital.
 
+p/s: if you too busy to find time to read abook, following youtube video may helps you:
+- https://www.youtube.com/watch?v=NbBkGxpmeg4
+- https://www.youtube.com/watch?v=RSaIOCHbuYw
+
 ---------------
 
 好书分享，上面四本必读，下面三本属于补助品。阅读次序本该从左到右，但如果不是本科生应该会被最上面左右闷死。建议读白色的 Hacker & painter, 然后lean startup, 再读hacker，最后 rainforest.
